@@ -1,0 +1,26 @@
+{
+  "name": "chowcini-v5.5",
+  "version": "5.5.0",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "nodemon server/index.js --watch server --watch client",
+    "start": "node server/index.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "reset-db": "node scripts/reset_db.js",
+    "send-tips": "node scripts/send_tips.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^8.4.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
